@@ -16,9 +16,17 @@ The predefined prototype experiment ran once: 4 datasets (Iris, Wine, Glass, Can
 
 In short: the BF–CBF difference depends on the dataset and the metric, CBF used more fitness evaluations, and no general superiority of either method is established.
 
-## Project B (in progress)
+## Project B
 
 Learned sensor representations, anomaly detection, and edge feasibility on UCI HAR. Project A files and results are not modified.
+
+The full experiment ran once: 360 clustering runs (26 failed), 540 anomaly runs, and 2 edge measurements.
+
+- `PROJECT_B_RUN_RECORD.md`: execution record, environments, and failures
+- `PROJECT_B_RESULTS.md`: results and their interpretation limits
+- `results/project_b/`: raw results, metadata sidecars, exported ONNX models, and analysis outputs, stored byte for byte
+
+In short: the autoencoder representation clustered better than raw signals, comparably to PCA, and worse than the handcrafted features; autoencoder reconstruction error was the best anomaly detector on average but failed, like the others, on withheld static activities; BF and CBF were not competitive with K-Means.
 
 - `PROJECT_B_PROTOCOL.md`: protocol version 1, frozen as tag `project-b-protocol-v1` before any training
 - `PROJECT_B_DATA.md`: dataset source, license, fingerprints, and structural check
@@ -30,6 +38,7 @@ Learned sensor representations, anomaly detection, and edge feasibility on UCI H
 - `run_project_b_anomaly.py`: RQ2 leave-one-activity-out anomaly experiment (`results/project_b/anomaly_results.csv`)
 - `run_project_b_edge.py`: RQ3 model size and ONNX Runtime latency (`results/project_b/edge_results.csv`)
 - `test_project_b.py`: tests, including leakage checks (`python test_project_b.py`)
+- `analyze_project_b.py`: predeclared analysis (`results/project_b/analysis/`)
 
 The raw data is not in Git; download it to `data/raw/uci_har_240.zip` as described in `PROJECT_B_DATA.md`.
 
