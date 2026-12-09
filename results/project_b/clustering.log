@@ -1,0 +1,374 @@
+START clustering (cloud resume) 2026-12-08T18:50:39+01:00
+Traceback (most recent call last):
+  File "/home/claude/run/repo/run_project_b_clustering.py", line 22, in <module>
+    from bf_reusable import run_bf
+ModuleNotFoundError: No module named 'bf_reusable'
+ERROR: The protocol tag project-b-protocol-v1 is not in the current history.
+RESTART 2026-12-08T18:58:16+01:00
+ERROR: The protocol tag project-b-protocol-v1 is not in the current history.
+RESTART2 2026-12-08T19:02:22+01:00
+RESUMED seed=0 (12 rows from checkpoint)
+RESUMED seed=1 (12 rows from checkpoint)
+RESUMED seed=2 (12 rows from checkpoint)
+SUCCESS seed=3 representation=HAND algorithm=KMEANS
+SUCCESS seed=3 representation=HAND algorithm=BF
+SUCCESS seed=3 representation=HAND algorithm=CBF
+SUCCESS seed=3 representation=RAW algorithm=KMEANS
+SUCCESS seed=3 representation=RAW algorithm=BF
+SUCCESS seed=3 representation=RAW algorithm=CBF
+SUCCESS seed=3 representation=PCA16 algorithm=KMEANS
+SUCCESS seed=3 representation=PCA16 algorithm=BF
+SUCCESS seed=3 representation=PCA16 algorithm=CBF
+SUCCESS seed=3 representation=AE16 algorithm=KMEANS
+SUCCESS seed=3 representation=AE16 algorithm=BF
+SUCCESS seed=3 representation=AE16 algorithm=CBF
+SUCCESS seed=4 representation=HAND algorithm=KMEANS
+SUCCESS seed=4 representation=HAND algorithm=BF
+SUCCESS seed=4 representation=HAND algorithm=CBF
+SUCCESS seed=4 representation=RAW algorithm=KMEANS
+SUCCESS seed=4 representation=RAW algorithm=BF
+SUCCESS seed=4 representation=RAW algorithm=CBF
+SUCCESS seed=4 representation=PCA16 algorithm=KMEANS
+SUCCESS seed=4 representation=PCA16 algorithm=BF
+SUCCESS seed=4 representation=PCA16 algorithm=CBF
+SUCCESS seed=4 representation=AE16 algorithm=KMEANS
+SUCCESS seed=4 representation=AE16 algorithm=BF
+SUCCESS seed=4 representation=AE16 algorithm=CBF
+RESTART3 2026-12-08T19:47:28+01:00
+RESUMED seed=0 (12 rows from checkpoint)
+RESUMED seed=1 (12 rows from checkpoint)
+RESUMED seed=2 (12 rows from checkpoint)
+RESUMED seed=3 (12 rows from checkpoint)
+RESUMED seed=4 (12 rows from checkpoint)
+SUCCESS seed=5 representation=HAND algorithm=KMEANS
+SUCCESS seed=5 representation=HAND algorithm=BF
+SUCCESS seed=5 representation=HAND algorithm=CBF
+SUCCESS seed=5 representation=RAW algorithm=KMEANS
+SUCCESS seed=5 representation=RAW algorithm=BF
+SUCCESS seed=5 representation=RAW algorithm=CBF
+SUCCESS seed=5 representation=PCA16 algorithm=KMEANS
+SUCCESS seed=5 representation=PCA16 algorithm=BF
+SUCCESS seed=5 representation=PCA16 algorithm=CBF
+SUCCESS seed=5 representation=AE16 algorithm=KMEANS
+SUCCESS seed=5 representation=AE16 algorithm=BF
+SUCCESS seed=5 representation=AE16 algorithm=CBF
+SUCCESS seed=6 representation=HAND algorithm=KMEANS
+SUCCESS seed=6 representation=HAND algorithm=BF
+SUCCESS seed=6 representation=HAND algorithm=CBF
+SUCCESS seed=6 representation=RAW algorithm=KMEANS
+SUCCESS seed=6 representation=RAW algorithm=BF
+SUCCESS seed=6 representation=RAW algorithm=CBF
+SUCCESS seed=6 representation=PCA16 algorithm=KMEANS
+SUCCESS seed=6 representation=PCA16 algorithm=BF
+SUCCESS seed=6 representation=PCA16 algorithm=CBF
+SUCCESS seed=6 representation=AE16 algorithm=KMEANS
+SUCCESS seed=6 representation=AE16 algorithm=BF
+SUCCESS seed=6 representation=AE16 algorithm=CBF
+SUCCESS seed=7 representation=HAND algorithm=KMEANS
+FAILED seed=7 representation=HAND algorithm=BF: RuntimeError: The initial population contains no valid clustering solution.
+FAILED seed=7 representation=HAND algorithm=CBF: RuntimeError: The initial population contains no valid clustering solution.
+SUCCESS seed=7 representation=RAW algorithm=KMEANS
+SUCCESS seed=7 representation=RAW algorithm=BF
+SUCCESS seed=7 representation=RAW algorithm=CBF
+SUCCESS seed=7 representation=PCA16 algorithm=KMEANS
+SUCCESS seed=7 representation=PCA16 algorithm=BF
+SUCCESS seed=7 representation=PCA16 algorithm=CBF
+SUCCESS seed=7 representation=AE16 algorithm=KMEANS
+SUCCESS seed=7 representation=AE16 algorithm=BF
+SUCCESS seed=7 representation=AE16 algorithm=CBF
+SUCCESS seed=8 representation=HAND algorithm=KMEANS
+FAILED seed=8 representation=HAND algorithm=BF: RuntimeError: The initial population contains no valid clustering solution.
+FAILED seed=8 representation=HAND algorithm=CBF: RuntimeError: The initial population contains no valid clustering solution.
+SUCCESS seed=8 representation=RAW algorithm=KMEANS
+SUCCESS seed=8 representation=RAW algorithm=BF
+SUCCESS seed=8 representation=RAW algorithm=CBF
+SUCCESS seed=8 representation=PCA16 algorithm=KMEANS
+SUCCESS seed=8 representation=PCA16 algorithm=BF
+SUCCESS seed=8 representation=PCA16 algorithm=CBF
+SUCCESS seed=8 representation=AE16 algorithm=KMEANS
+SUCCESS seed=8 representation=AE16 algorithm=BF
+SUCCESS seed=8 representation=AE16 algorithm=CBF
+SUCCESS seed=9 representation=HAND algorithm=KMEANS
+FAILED seed=9 representation=HAND algorithm=BF: RuntimeError: The initial population contains no valid clustering solution.
+FAILED seed=9 representation=HAND algorithm=CBF: RuntimeError: The initial population contains no valid clustering solution.
+SUCCESS seed=9 representation=RAW algorithm=KMEANS
+SUCCESS seed=9 representation=RAW algorithm=BF
+SUCCESS seed=9 representation=RAW algorithm=CBF
+SUCCESS seed=9 representation=PCA16 algorithm=KMEANS
+SUCCESS seed=9 representation=PCA16 algorithm=BF
+SUCCESS seed=9 representation=PCA16 algorithm=CBF
+SUCCESS seed=9 representation=AE16 algorithm=KMEANS
+SUCCESS seed=9 representation=AE16 algorithm=BF
+SUCCESS seed=9 representation=AE16 algorithm=CBF
+SUCCESS seed=10 representation=HAND algorithm=KMEANS
+SUCCESS seed=10 representation=HAND algorithm=BF
+SUCCESS seed=10 representation=HAND algorithm=CBF
+SUCCESS seed=10 representation=RAW algorithm=KMEANS
+SUCCESS seed=10 representation=RAW algorithm=BF
+SUCCESS seed=10 representation=RAW algorithm=CBF
+SUCCESS seed=10 representation=PCA16 algorithm=KMEANS
+SUCCESS seed=10 representation=PCA16 algorithm=BF
+SUCCESS seed=10 representation=PCA16 algorithm=CBF
+SUCCESS seed=10 representation=AE16 algorithm=KMEANS
+SUCCESS seed=10 representation=AE16 algorithm=BF
+SUCCESS seed=10 representation=AE16 algorithm=CBF
+SUCCESS seed=11 representation=HAND algorithm=KMEANS
+SUCCESS seed=11 representation=HAND algorithm=BF
+SUCCESS seed=11 representation=HAND algorithm=CBF
+SUCCESS seed=11 representation=RAW algorithm=KMEANS
+SUCCESS seed=11 representation=RAW algorithm=BF
+SUCCESS seed=11 representation=RAW algorithm=CBF
+SUCCESS seed=11 representation=PCA16 algorithm=KMEANS
+SUCCESS seed=11 representation=PCA16 algorithm=BF
+SUCCESS seed=11 representation=PCA16 algorithm=CBF
+SUCCESS seed=11 representation=AE16 algorithm=KMEANS
+SUCCESS seed=11 representation=AE16 algorithm=BF
+SUCCESS seed=11 representation=AE16 algorithm=CBF
+SUCCESS seed=12 representation=HAND algorithm=KMEANS
+SUCCESS seed=12 representation=HAND algorithm=BF
+SUCCESS seed=12 representation=HAND algorithm=CBF
+SUCCESS seed=12 representation=RAW algorithm=KMEANS
+SUCCESS seed=12 representation=RAW algorithm=BF
+SUCCESS seed=12 representation=RAW algorithm=CBF
+SUCCESS seed=12 representation=PCA16 algorithm=KMEANS
+SUCCESS seed=12 representation=PCA16 algorithm=BF
+SUCCESS seed=12 representation=PCA16 algorithm=CBF
+SUCCESS seed=12 representation=AE16 algorithm=KMEANS
+SUCCESS seed=12 representation=AE16 algorithm=BF
+SUCCESS seed=12 representation=AE16 algorithm=CBF
+SUCCESS seed=13 representation=HAND algorithm=KMEANS
+SUCCESS seed=13 representation=HAND algorithm=BF
+SUCCESS seed=13 representation=HAND algorithm=CBF
+SUCCESS seed=13 representation=RAW algorithm=KMEANS
+SUCCESS seed=13 representation=RAW algorithm=BF
+SUCCESS seed=13 representation=RAW algorithm=CBF
+SUCCESS seed=13 representation=PCA16 algorithm=KMEANS
+SUCCESS seed=13 representation=PCA16 algorithm=BF
+SUCCESS seed=13 representation=PCA16 algorithm=CBF
+SUCCESS seed=13 representation=AE16 algorithm=KMEANS
+SUCCESS seed=13 representation=AE16 algorithm=BF
+SUCCESS seed=13 representation=AE16 algorithm=CBF
+SUCCESS seed=14 representation=HAND algorithm=KMEANS
+SUCCESS seed=14 representation=HAND algorithm=BF
+SUCCESS seed=14 representation=HAND algorithm=CBF
+SUCCESS seed=14 representation=RAW algorithm=KMEANS
+SUCCESS seed=14 representation=RAW algorithm=BF
+SUCCESS seed=14 representation=RAW algorithm=CBF
+SUCCESS seed=14 representation=PCA16 algorithm=KMEANS
+SUCCESS seed=14 representation=PCA16 algorithm=BF
+SUCCESS seed=14 representation=PCA16 algorithm=CBF
+SUCCESS seed=14 representation=AE16 algorithm=KMEANS
+SUCCESS seed=14 representation=AE16 algorithm=BF
+SUCCESS seed=14 representation=AE16 algorithm=CBF
+SUCCESS seed=15 representation=HAND algorithm=KMEANS
+SUCCESS seed=15 representation=HAND algorithm=BF
+SUCCESS seed=15 representation=HAND algorithm=CBF
+SUCCESS seed=15 representation=RAW algorithm=KMEANS
+SUCCESS seed=15 representation=RAW algorithm=BF
+SUCCESS seed=15 representation=RAW algorithm=CBF
+SUCCESS seed=15 representation=PCA16 algorithm=KMEANS
+SUCCESS seed=15 representation=PCA16 algorithm=BF
+SUCCESS seed=15 representation=PCA16 algorithm=CBF
+SUCCESS seed=15 representation=AE16 algorithm=KMEANS
+SUCCESS seed=15 representation=AE16 algorithm=BF
+SUCCESS seed=15 representation=AE16 algorithm=CBF
+SUCCESS seed=16 representation=HAND algorithm=KMEANS
+SUCCESS seed=16 representation=HAND algorithm=BF
+SUCCESS seed=16 representation=HAND algorithm=CBF
+SUCCESS seed=16 representation=RAW algorithm=KMEANS
+SUCCESS seed=16 representation=RAW algorithm=BF
+SUCCESS seed=16 representation=RAW algorithm=CBF
+SUCCESS seed=16 representation=PCA16 algorithm=KMEANS
+SUCCESS seed=16 representation=PCA16 algorithm=BF
+SUCCESS seed=16 representation=PCA16 algorithm=CBF
+SUCCESS seed=16 representation=AE16 algorithm=KMEANS
+SUCCESS seed=16 representation=AE16 algorithm=BF
+SUCCESS seed=16 representation=AE16 algorithm=CBF
+SUCCESS seed=17 representation=HAND algorithm=KMEANS
+SUCCESS seed=17 representation=HAND algorithm=BF
+SUCCESS seed=17 representation=HAND algorithm=CBF
+SUCCESS seed=17 representation=RAW algorithm=KMEANS
+SUCCESS seed=17 representation=RAW algorithm=BF
+SUCCESS seed=17 representation=RAW algorithm=CBF
+SUCCESS seed=17 representation=PCA16 algorithm=KMEANS
+SUCCESS seed=17 representation=PCA16 algorithm=BF
+SUCCESS seed=17 representation=PCA16 algorithm=CBF
+SUCCESS seed=17 representation=AE16 algorithm=KMEANS
+SUCCESS seed=17 representation=AE16 algorithm=BF
+SUCCESS seed=17 representation=AE16 algorithm=CBF
+SUCCESS seed=18 representation=HAND algorithm=KMEANS
+FAILED seed=18 representation=HAND algorithm=BF: RuntimeError: The initial population contains no valid clustering solution.
+FAILED seed=18 representation=HAND algorithm=CBF: RuntimeError: The initial population contains no valid clustering solution.
+SUCCESS seed=18 representation=RAW algorithm=KMEANS
+SUCCESS seed=18 representation=RAW algorithm=BF
+SUCCESS seed=18 representation=RAW algorithm=CBF
+SUCCESS seed=18 representation=PCA16 algorithm=KMEANS
+SUCCESS seed=18 representation=PCA16 algorithm=BF
+SUCCESS seed=18 representation=PCA16 algorithm=CBF
+SUCCESS seed=18 representation=AE16 algorithm=KMEANS
+SUCCESS seed=18 representation=AE16 algorithm=BF
+SUCCESS seed=18 representation=AE16 algorithm=CBF
+SUCCESS seed=19 representation=HAND algorithm=KMEANS
+FAILED seed=19 representation=HAND algorithm=BF: RuntimeError: The initial population contains no valid clustering solution.
+FAILED seed=19 representation=HAND algorithm=CBF: RuntimeError: The initial population contains no valid clustering solution.
+SUCCESS seed=19 representation=RAW algorithm=KMEANS
+SUCCESS seed=19 representation=RAW algorithm=BF
+SUCCESS seed=19 representation=RAW algorithm=CBF
+SUCCESS seed=19 representation=PCA16 algorithm=KMEANS
+SUCCESS seed=19 representation=PCA16 algorithm=BF
+SUCCESS seed=19 representation=PCA16 algorithm=CBF
+SUCCESS seed=19 representation=AE16 algorithm=KMEANS
+SUCCESS seed=19 representation=AE16 algorithm=BF
+SUCCESS seed=19 representation=AE16 algorithm=CBF
+SUCCESS seed=20 representation=HAND algorithm=KMEANS
+SUCCESS seed=20 representation=HAND algorithm=BF
+SUCCESS seed=20 representation=HAND algorithm=CBF
+SUCCESS seed=20 representation=RAW algorithm=KMEANS
+SUCCESS seed=20 representation=RAW algorithm=BF
+SUCCESS seed=20 representation=RAW algorithm=CBF
+SUCCESS seed=20 representation=PCA16 algorithm=KMEANS
+SUCCESS seed=20 representation=PCA16 algorithm=BF
+SUCCESS seed=20 representation=PCA16 algorithm=CBF
+SUCCESS seed=20 representation=AE16 algorithm=KMEANS
+SUCCESS seed=20 representation=AE16 algorithm=BF
+SUCCESS seed=20 representation=AE16 algorithm=CBF
+SUCCESS seed=21 representation=HAND algorithm=KMEANS
+FAILED seed=21 representation=HAND algorithm=BF: RuntimeError: The initial population contains no valid clustering solution.
+FAILED seed=21 representation=HAND algorithm=CBF: RuntimeError: The initial population contains no valid clustering solution.
+SUCCESS seed=21 representation=RAW algorithm=KMEANS
+SUCCESS seed=21 representation=RAW algorithm=BF
+SUCCESS seed=21 representation=RAW algorithm=CBF
+SUCCESS seed=21 representation=PCA16 algorithm=KMEANS
+SUCCESS seed=21 representation=PCA16 algorithm=BF
+SUCCESS seed=21 representation=PCA16 algorithm=CBF
+SUCCESS seed=21 representation=AE16 algorithm=KMEANS
+SUCCESS seed=21 representation=AE16 algorithm=BF
+SUCCESS seed=21 representation=AE16 algorithm=CBF
+SUCCESS seed=22 representation=HAND algorithm=KMEANS
+FAILED seed=22 representation=HAND algorithm=BF: RuntimeError: The initial population contains no valid clustering solution.
+FAILED seed=22 representation=HAND algorithm=CBF: RuntimeError: The initial population contains no valid clustering solution.
+SUCCESS seed=22 representation=RAW algorithm=KMEANS
+SUCCESS seed=22 representation=RAW algorithm=BF
+SUCCESS seed=22 representation=RAW algorithm=CBF
+SUCCESS seed=22 representation=PCA16 algorithm=KMEANS
+SUCCESS seed=22 representation=PCA16 algorithm=BF
+SUCCESS seed=22 representation=PCA16 algorithm=CBF
+SUCCESS seed=22 representation=AE16 algorithm=KMEANS
+SUCCESS seed=22 representation=AE16 algorithm=BF
+SUCCESS seed=22 representation=AE16 algorithm=CBF
+SUCCESS seed=23 representation=HAND algorithm=KMEANS
+FAILED seed=23 representation=HAND algorithm=BF: RuntimeError: The initial population contains no valid clustering solution.
+FAILED seed=23 representation=HAND algorithm=CBF: RuntimeError: The initial population contains no valid clustering solution.
+SUCCESS seed=23 representation=RAW algorithm=KMEANS
+SUCCESS seed=23 representation=RAW algorithm=BF
+SUCCESS seed=23 representation=RAW algorithm=CBF
+SUCCESS seed=23 representation=PCA16 algorithm=KMEANS
+SUCCESS seed=23 representation=PCA16 algorithm=BF
+SUCCESS seed=23 representation=PCA16 algorithm=CBF
+SUCCESS seed=23 representation=AE16 algorithm=KMEANS
+SUCCESS seed=23 representation=AE16 algorithm=BF
+SUCCESS seed=23 representation=AE16 algorithm=CBF
+SUCCESS seed=24 representation=HAND algorithm=KMEANS
+FAILED seed=24 representation=HAND algorithm=BF: RuntimeError: The initial population contains no valid clustering solution.
+FAILED seed=24 representation=HAND algorithm=CBF: RuntimeError: The initial population contains no valid clustering solution.
+SUCCESS seed=24 representation=RAW algorithm=KMEANS
+SUCCESS seed=24 representation=RAW algorithm=BF
+SUCCESS seed=24 representation=RAW algorithm=CBF
+SUCCESS seed=24 representation=PCA16 algorithm=KMEANS
+SUCCESS seed=24 representation=PCA16 algorithm=BF
+SUCCESS seed=24 representation=PCA16 algorithm=CBF
+SUCCESS seed=24 representation=AE16 algorithm=KMEANS
+SUCCESS seed=24 representation=AE16 algorithm=BF
+SUCCESS seed=24 representation=AE16 algorithm=CBF
+SUCCESS seed=25 representation=HAND algorithm=KMEANS
+FAILED seed=25 representation=HAND algorithm=BF: RuntimeError: The initial population contains no valid clustering solution.
+FAILED seed=25 representation=HAND algorithm=CBF: RuntimeError: The initial population contains no valid clustering solution.
+SUCCESS seed=25 representation=RAW algorithm=KMEANS
+SUCCESS seed=25 representation=RAW algorithm=BF
+SUCCESS seed=25 representation=RAW algorithm=CBF
+SUCCESS seed=25 representation=PCA16 algorithm=KMEANS
+SUCCESS seed=25 representation=PCA16 algorithm=BF
+SUCCESS seed=25 representation=PCA16 algorithm=CBF
+SUCCESS seed=25 representation=AE16 algorithm=KMEANS
+SUCCESS seed=25 representation=AE16 algorithm=BF
+SUCCESS seed=25 representation=AE16 algorithm=CBF
+SUCCESS seed=26 representation=HAND algorithm=KMEANS
+SUCCESS seed=26 representation=HAND algorithm=BF
+SUCCESS seed=26 representation=HAND algorithm=CBF
+SUCCESS seed=26 representation=RAW algorithm=KMEANS
+RESTART4 2026-12-09T16:10:17+01:00
+RESUMED seed=0 (12 rows from checkpoint)
+RESUMED seed=1 (12 rows from checkpoint)
+RESUMED seed=2 (12 rows from checkpoint)
+RESUMED seed=3 (12 rows from checkpoint)
+RESUMED seed=4 (12 rows from checkpoint)
+RESUMED seed=5 (12 rows from checkpoint)
+RESUMED seed=6 (12 rows from checkpoint)
+RESUMED seed=7 (12 rows from checkpoint)
+RESUMED seed=8 (12 rows from checkpoint)
+RESUMED seed=9 (12 rows from checkpoint)
+RESUMED seed=10 (12 rows from checkpoint)
+RESUMED seed=11 (12 rows from checkpoint)
+RESUMED seed=12 (12 rows from checkpoint)
+RESUMED seed=13 (12 rows from checkpoint)
+RESUMED seed=14 (12 rows from checkpoint)
+RESUMED seed=15 (12 rows from checkpoint)
+RESUMED seed=16 (12 rows from checkpoint)
+RESUMED seed=17 (12 rows from checkpoint)
+RESUMED seed=18 (12 rows from checkpoint)
+RESUMED seed=19 (12 rows from checkpoint)
+RESUMED seed=20 (12 rows from checkpoint)
+RESUMED seed=21 (12 rows from checkpoint)
+RESUMED seed=22 (12 rows from checkpoint)
+RESUMED seed=23 (12 rows from checkpoint)
+RESUMED seed=24 (12 rows from checkpoint)
+RESUMED seed=25 (12 rows from checkpoint)
+SUCCESS seed=26 representation=HAND algorithm=KMEANS
+SUCCESS seed=26 representation=HAND algorithm=BF
+SUCCESS seed=26 representation=HAND algorithm=CBF
+SUCCESS seed=26 representation=RAW algorithm=KMEANS
+SUCCESS seed=26 representation=RAW algorithm=BF
+SUCCESS seed=26 representation=RAW algorithm=CBF
+SUCCESS seed=26 representation=PCA16 algorithm=KMEANS
+SUCCESS seed=26 representation=PCA16 algorithm=BF
+SUCCESS seed=26 representation=PCA16 algorithm=CBF
+SUCCESS seed=26 representation=AE16 algorithm=KMEANS
+SUCCESS seed=26 representation=AE16 algorithm=BF
+SUCCESS seed=26 representation=AE16 algorithm=CBF
+SUCCESS seed=27 representation=HAND algorithm=KMEANS
+SUCCESS seed=27 representation=HAND algorithm=BF
+SUCCESS seed=27 representation=HAND algorithm=CBF
+SUCCESS seed=27 representation=RAW algorithm=KMEANS
+SUCCESS seed=27 representation=RAW algorithm=BF
+SUCCESS seed=27 representation=RAW algorithm=CBF
+SUCCESS seed=27 representation=PCA16 algorithm=KMEANS
+SUCCESS seed=27 representation=PCA16 algorithm=BF
+SUCCESS seed=27 representation=PCA16 algorithm=CBF
+SUCCESS seed=27 representation=AE16 algorithm=KMEANS
+SUCCESS seed=27 representation=AE16 algorithm=BF
+SUCCESS seed=27 representation=AE16 algorithm=CBF
+SUCCESS seed=28 representation=HAND algorithm=KMEANS
+SUCCESS seed=28 representation=HAND algorithm=BF
+SUCCESS seed=28 representation=HAND algorithm=CBF
+SUCCESS seed=28 representation=RAW algorithm=KMEANS
+SUCCESS seed=28 representation=RAW algorithm=BF
+SUCCESS seed=28 representation=RAW algorithm=CBF
+SUCCESS seed=28 representation=PCA16 algorithm=KMEANS
+SUCCESS seed=28 representation=PCA16 algorithm=BF
+SUCCESS seed=28 representation=PCA16 algorithm=CBF
+SUCCESS seed=28 representation=AE16 algorithm=KMEANS
+SUCCESS seed=28 representation=AE16 algorithm=BF
+SUCCESS seed=28 representation=AE16 algorithm=CBF
+SUCCESS seed=29 representation=HAND algorithm=KMEANS
+FAILED seed=29 representation=HAND algorithm=BF: RuntimeError: The initial population contains no valid clustering solution.
+FAILED seed=29 representation=HAND algorithm=CBF: RuntimeError: The initial population contains no valid clustering solution.
+SUCCESS seed=29 representation=RAW algorithm=KMEANS
+SUCCESS seed=29 representation=RAW algorithm=BF
+SUCCESS seed=29 representation=RAW algorithm=CBF
+SUCCESS seed=29 representation=PCA16 algorithm=KMEANS
+SUCCESS seed=29 representation=PCA16 algorithm=BF
+SUCCESS seed=29 representation=PCA16 algorithm=CBF
+SUCCESS seed=29 representation=AE16 algorithm=KMEANS
+SUCCESS seed=29 representation=AE16 algorithm=BF
+SUCCESS seed=29 representation=AE16 algorithm=CBF
+Wrote 360 rows (26 failed) to /home/claude/run/repo/results/project_b/clustering_results.csv.

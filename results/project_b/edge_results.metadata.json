@@ -1,0 +1,37 @@
+{
+  "allow_dirty_tree": false,
+  "autoencoder_config": {
+    "batch_size": 128,
+    "epochs": 30,
+    "latent_dim": 16,
+    "learning_rate": 0.001,
+    "num_threads": 4
+  },
+  "command": [
+    "/home/claude/run/repo/.venv/bin/python",
+    "run_project_b_edge.py"
+  ],
+  "completed_at_utc": "2026-12-09T18:10:17+00:00",
+  "cpu": "Intel(R) Xeon(R) Processor @ 2.30GHz",
+  "experiment": "edge",
+  "failed_row_count": 0,
+  "full_protocol_design": true,
+  "git_commit": "15cc843517e7f4eb09be7295c69d415d646a9a2d",
+  "git_tree_clean": true,
+  "latency_input": "first standardized test window, shape (1, 9, 128), float32",
+  "model_directory": "edge_results_models",
+  "numpy_version": "2.5.2",
+  "onnx_version": "1.23.2",
+  "onnxruntime_version": "1.31.1",
+  "operating_system": "Linux-6.18.44-fc-v1422-x86_64-with-glibc2.39",
+  "protocol_tag": "project-b-protocol-v1",
+  "protocol_tag_commit": "fb043e15b9bc4638cea162a003ffced5a3d2b7b8",
+  "python_version": "3.13.18",
+  "results_file": "edge_results.csv",
+  "results_sha256": "bc356854cdd0e0e4863bfef4256fb7b9f822e15a0391525d9755165c12a9d001",
+  "row_count": 2,
+  "scipy_version": "1.18.0",
+  "sklearn_version": "1.9.0",
+  "started_at_utc": "2026-12-09T18:09:24+00:00",
+  "torch_version": "2.15.0+cpu"
+}
