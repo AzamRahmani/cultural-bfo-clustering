@@ -42,6 +42,11 @@ In short: the autoencoder representation clustered better than raw signals, comp
 
 The raw data is not in Git; download it to `data/raw/uci_har_240.zip` as described in `PROJECT_B_DATA.md`.
 
+## Thesis Verification
+
+- `THESIS_DIRECT_READING.md`: Chapters 4 and 5 read directly; confirmed items, unspecified parameters, new findings, and the decisions they require
+- `check_thesis_scaling.py`: shows that the thesis K-Means intra-cluster distances match unnormalized Iris and Wine
+
 ## Current Implementation
 
 - K-Means baselines for Iris, Wine, Glass, and Cancer
