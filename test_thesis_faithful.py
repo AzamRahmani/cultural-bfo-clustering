@@ -117,6 +117,30 @@ def test_thesis_kmeans_values_need_raw_data():
     assert best_intra_cluster_distance(data_space(wine, "zscore"), 3) < 1000
 
 
+def test_runner_rows_are_complete_and_numeric():
+    from run_thesis_faithful import COLUMNS, METHODS, run_experiment
+
+    loader = lambda name: (IRIS.data, IRIS.target)
+    rows = run_experiment(["iris"], ["raw"], METHODS, [0], log=lambda message: None, loader=loader)
+    assert [row["method"] for row in rows] == list(METHODS)
+    for row in rows:
+        assert set(row) == set(COLUMNS)
+        assert row["run_status"] == "success", row
+        for column in ("squared_distance", "intra_cluster_distance", "error_rate_percent", "runtime_seconds"):
+            assert type(row[column]) is float, (column, type(row[column]))
+        for column in ("objective_evaluations", "repairs"):
+            assert type(row[column]) is int, column
+
+
+def test_analysis_plan_has_96_comparisons():
+    from analyze_thesis_faithful import comparisons
+
+    plan = comparisons()
+    assert len(plan) == 96
+    assert sum(entry[0] == "C" for entry in plan) == 8
+    assert all(entry[5] == "CBF" for entry in plan)
+
+
 if __name__ == "__main__":
     for test in [value for key, value in list(globals().items()) if key.startswith("test_")]:
         test()

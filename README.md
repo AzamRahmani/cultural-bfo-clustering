@@ -49,6 +49,8 @@ The raw data is not in Git; download it to `data/raw/uci_har_240.zip` as describ
 - `THESIS_FAITHFUL_DECISIONS.md`: decisions and documented assumptions for the thesis-faithful variants
 - `thesis_common.py`, `bf_thesis.py`, `baselines_thesis.py`: thesis-faithful BF, CBF, and GA, PSO, GSA, BH baselines on raw or z-scored data; the Project A prototypes are unchanged
 - `test_thesis_faithful.py`: tests for the thesis-faithful variants (`python test_thesis_faithful.py`)
+- `THESIS_FAITHFUL_PROTOCOL.md`: protocol of experiment TF1 (1,680 runs), fixed before any run
+- `run_thesis_faithful.py`, `analyze_thesis_faithful.py`: TF1 runner and its predeclared analysis (`results/thesis_faithful/`)
 
 ## Current Implementation
 
