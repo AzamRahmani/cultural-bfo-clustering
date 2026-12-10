@@ -51,6 +51,7 @@ The raw data is not in Git; download it to `data/raw/uci_har_240.zip` as describ
 - `test_thesis_faithful.py`: tests for the thesis-faithful variants (`python test_thesis_faithful.py`)
 - `THESIS_FAITHFUL_PROTOCOL.md`: protocol of experiment TF1 (1,680 runs), fixed before any run
 - `run_thesis_faithful.py`, `analyze_thesis_faithful.py`: TF1 runner and its predeclared analysis (`results/thesis_faithful/`)
+- `TF1_RESULTS.md`: TF1 results. CBF beats BF and the metaheuristic baselines and is the most stable of them, but does not beat K-Means, and the improvements reported in Tables 5-3 and 5-5 were not reached
 
 ## Current Implementation
 
