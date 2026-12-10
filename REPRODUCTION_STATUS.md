@@ -135,7 +135,8 @@ Completed in Project A: predefined 30-seed protocol, runtime measurement, fitnes
 - Project B is the modern AI extension.
 - Project A should be frozen and tagged before Project B begins.
 - Project B must not silently modify Project A results.
-- Project B will later investigate sensor data, learned representations, anomaly detection, and edge feasibility.
+- Project B investigated sensor data (UCI HAR), learned representations, anomaly detection, and edge feasibility. It ran once in full under the frozen protocol `project-b-protocol-v1`; see `PROJECT_B_RUN_RECORD.md` and `PROJECT_B_RESULTS.md`. Its results are tagged `project-b-v1`.
+- Project A files and results were not modified by Project B.
 
 ## Explicit implementation limitations
 
