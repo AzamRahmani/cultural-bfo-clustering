@@ -1,8 +1,15 @@
 # Cultural Bacterial Foraging for Data Clustering
 
-This repository is a Python reimplementation and incremental evaluation of a master's thesis that combines Bacterial Foraging Optimization with a Cultural Algorithm for data clustering.
+This repository is a Python reimplementation and evaluation of my master's thesis (M.Sc. Computer Engineering – Software Engineering, Islamic Azad University, Qazvin Branch, 2016), which combines Bacterial Foraging Optimization with a Cultural Algorithm for data clustering. The original MATLAB code is not available, so the method was rebuilt from its written description and tested under predeclared protocols.
 
-The current repository is an exploratory prototype. It is not yet the complete thesis reproduction.
+## Key Findings
+
+- **Cultural knowledge helps bacterial foraging.** In a 1,680-run experiment (4 datasets, raw and z-scored features, 7 methods, 30 seeds), the Cultural BF method reached a lower intra-cluster distance than plain BF in every seed on every dataset, at a similar evaluation cost, and was the most stable metaheuristic ([`TF1_RESULTS.md`](TF1_RESULTS.md)).
+- **It does not beat K-Means.** K-Means was as good or better in all 16 comparisons and significantly better in 7, at a fraction of the computation. The improvements reported in the 2016 thesis were not reproduced.
+- **The 2016 tables used unnormalized data.** The reported K-Means intra-cluster distances match raw features (Wine: 16,555.68 against 16,555.7), although the thesis states that features were normalized ([`check_thesis_scaling.py`](check_thesis_scaling.py), [`THESIS_DIRECT_READING.md`](THESIS_DIRECT_READING.md)).
+- **Extension to sensor data.** On UCI HAR, a 16-dimensional convolutional autoencoder clustered activities better than raw signals, comparably to PCA and worse than handcrafted features; its reconstruction error was the best novelty detector on average but failed on withheld sitting and standing; the encoder has 44,560 parameters and runs in 0.017 ms per window on a server CPU ([`PROJECT_B_RESULTS.md`](PROJECT_B_RESULTS.md)).
+
+Every experiment has a protocol committed before it ran, 30 seeds, paired Wilcoxon tests with Holm correction, and raw results with SHA-256 fingerprints.
 
 ## Experiment V1 (Project A)
 
