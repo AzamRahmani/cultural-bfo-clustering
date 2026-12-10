@@ -11,6 +11,8 @@ This repository is a Python reimplementation and evaluation of my master's thesi
 
 Every experiment has a protocol committed before it ran, 30 seeds, paired Wilcoxon tests with Holm correction, and raw results with SHA-256 fingerprints.
 
+To run all tests or rerun any experiment in Docker, see [`DOCKER.md`](DOCKER.md): `docker compose build`, then `docker compose run --rm tests`.
+
 ## Experiment V1 (Project A)
 
 The predefined prototype experiment ran once: 4 datasets (Iris, Wine, Glass, Cancer) × 2 algorithms (BF, CBF) × 30 seeds = 240 runs, with 8 Glass failures retained.

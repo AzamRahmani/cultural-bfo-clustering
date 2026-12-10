@@ -1,0 +1,53 @@
+# Services for running the repository in Docker. See DOCKER.md.
+#
+#   docker compose build
+#   docker compose run --rm tests
+#   docker compose run --rm tf1
+#   docker compose run --rm tf1-analysis
+#   docker compose run --rm project-b
+#
+# New results are written to ./docker-output on the host, never over the
+# committed results inside the image.
+
+x-image: &image
+  build: .
+  image: cultural-bfo-clustering:latest
+
+services:
+  tests:
+    <<: *image
+    volumes:
+      - ./data:/app/data
+    command: ["python", "run_all_tests.py"]
+
+  tf1:
+    <<: *image
+    volumes:
+      - ./docker-output:/out
+    command: ["python", "run_thesis_faithful.py", "--output", "/out/thesis_faithful/tf1_results.csv"]
+
+  tf1-analysis:
+    <<: *image
+    volumes:
+      - ./docker-output:/out
+    command:
+      - python
+      - analyze_thesis_faithful.py
+      - --results
+      - /out/thesis_faithful/tf1_results.csv
+      - --output-dir
+      - /out/thesis_faithful/analysis
+
+  project-b:
+    <<: *image
+    volumes:
+      - ./data:/app/data
+      - ./docker-output:/out
+    command:
+      - sh
+      - -c
+      - >-
+        python run_project_b_clustering.py --output /out/project_b/clustering_results.csv &&
+        python run_project_b_anomaly.py --output /out/project_b/anomaly_results.csv &&
+        python run_project_b_edge.py --output /out/project_b/edge_results.csv &&
+        python analyze_project_b.py --results-dir /out/project_b --output-dir /out/project_b/analysis
