@@ -1,0 +1,36 @@
+cff-version: 1.2.0
+message: "If you use this software or its results, please cite it as below."
+title: "Cultural Bacterial Foraging for Data Clustering: a reproducibility study and extension"
+abstract: >-
+  Python reimplementation and predeclared re-evaluation of a 2016 master's
+  thesis method that combines Bacterial Foraging Optimization with a Cultural
+  Algorithm for data clustering (1,680-run benchmark against K-Means, GA, PSO,
+  GSA and Black Hole), with an extension to learned sensor representations,
+  novelty detection and ONNX edge measurements on UCI HAR.
+authors:
+  - family-names: Rahmani
+    given-names: Azam
+    affiliation: Fachhochschule Dortmund
+type: software
+license: MIT
+repository-code: "https://github.com/AzamRahmani/cultural-bfo-clustering"
+date-released: "2026-12-11"
+keywords:
+  - clustering
+  - bacterial foraging optimization
+  - cultural algorithm
+  - metaheuristics
+  - reproducibility
+  - human activity recognition
+  - autoencoder
+  - edge AI
+references:
+  - type: thesis
+    title: "A hybrid approach based on Bacterial Foraging Optimization and the Cultural Algorithm for data clustering"
+    authors:
+      - family-names: Rahmani
+        given-names: Azam
+    thesis-type: "Master's thesis"
+    institution:
+      name: "Islamic Azad University, Qazvin Branch"
+    year: 2016

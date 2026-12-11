@@ -1,5 +1,8 @@
 # Cultural Bacterial Foraging for Data Clustering
 
+[![tests](https://github.com/AzamRahmani/cultural-bfo-clustering/actions/workflows/tests.yml/badge.svg)](https://github.com/AzamRahmani/cultural-bfo-clustering/actions/workflows/tests.yml)
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+
 This repository is a Python reimplementation and evaluation of my master's thesis (M.Sc. Computer Engineering – Software Engineering, Islamic Azad University, Qazvin Branch, 2016), which combines Bacterial Foraging Optimization with a Cultural Algorithm for data clustering. The original MATLAB code is not available, so the method was rebuilt from its written description and tested under predeclared protocols.
 
 ## Key Findings
@@ -233,3 +236,7 @@ Verified on 2026-11-02 (Linux container, Python 3.14.5, image `python:3.14.5-sli
 - `test_project.py` passes offline with the same seed-42 regression values and fitness-evaluation counts as on Windows.
 - The V1 results CSV keeps its recorded SHA-256 fingerprint.
 - Re-running the analysis gives identical paired-test output. In the descriptive output, 27 confidence-interval bounds differ from the Windows-generated file in the last floating-point digit (maximum relative difference 1.2e-15), from platform differences in floating-point libraries; all other values are identical.
+
+## License and Citation
+
+The code is released under the [MIT License](LICENSE). If you use the code or results, please cite them using [`CITATION.cff`](CITATION.cff); GitHub shows a "Cite this repository" button for it.
