@@ -1,6 +1,6 @@
 # Thesis Direct Reading: Chapters 4 and 5
 
-This record verifies the items of `THESIS_EVIDENCE_AUDIT.md` against the text of
+This record verifies the items of `docs/archive/THESIS_EVIDENCE_AUDIT.md` against the text of
 `original_thesis.pdf` (83 pages, kept in the separate `AzamRahmani/thesis`
 repository), Chapters 4 (Proposed Data-Clustering Method) and 5 (Experiments
 and Evaluation of Results). Section numbers below are the thesis's own.
@@ -81,7 +81,7 @@ Confirmed: Chapter 5 evaluates Iris, Wine, Cancer against K-Means, GA, PSO,
 and BFOA. Chapter 6 (6-2) summarizes four datasets including Glass and
 comparison methods K-Means, GSA, BF, and BH, none of which have results in
 Chapter 5. GSA and BH are listed as missing implementations in
-`REPRODUCTION_STATUS.md`; on the Chapter 5 evidence they are not needed, and
+`docs/archive/REPRODUCTION_STATUS.md`; on the Chapter 5 evidence they are not needed, and
 GA and PSO would be.
 
 ## 4. Decisions Required

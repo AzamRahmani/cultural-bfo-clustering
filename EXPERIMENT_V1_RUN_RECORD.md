@@ -103,7 +103,7 @@ inconsistent success.
 - In the 115 successful CBF runs the check passed, so the returned archived
   solution was at least as good as the final population.
 - BF has no persistent archive and returns the best solution in the final
-  population (see `BF_LIFECYCLE_AUDIT.md`). The two methods therefore select
+  population (see `docs/archive/BF_LIFECYCLE_AUDIT.md`). The two methods therefore select
   their returned result differently; this asymmetry must be stated whenever
   BF and CBF `best_fitness` are compared.
 
