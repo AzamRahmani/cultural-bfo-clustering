@@ -75,6 +75,9 @@ Intra-cluster distance, thesis value (Table 5-3) beside the TF1 minimum over
   any of the 210 raw runs per dataset reached the thesis values for GA, PSO,
   BFOA or the proposed method on Wine or Cancer; on Iris, only the thesis
   K-Means value was reached.
+- **Why they could not be reached.** Eight of these values lie below the lowest distance found for the data
+  with the same number of clusters (Iris 96.54, Wine 16,292.18, Cancer 2,964.39; `check_thesis_minimum.py`).
+  The thesis K-Means value on Cancer equals that minimum; K-Means itself gives 2,986.96.
 - **Stability agrees in direction.** Among the methods of Table 5-4, CBF had
   the smallest sample standard deviation of intra-cluster distance on every
   dataset (Iris 0.18, Wine
