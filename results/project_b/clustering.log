@@ -1,6 +1,6 @@
 START clustering (cloud resume) 2026-12-08T18:50:39+01:00
 Traceback (most recent call last):
-  File "/home/claude/run/repo/run_project_b_clustering.py", line 22, in <module>
+  File "run_project_b_clustering.py", line 22, in <module>
     from bf_reusable import run_bf
 ModuleNotFoundError: No module named 'bf_reusable'
 ERROR: The protocol tag project-b-protocol-v1 is not in the current history.
@@ -371,4 +371,4 @@ SUCCESS seed=29 representation=PCA16 algorithm=CBF
 SUCCESS seed=29 representation=AE16 algorithm=KMEANS
 SUCCESS seed=29 representation=AE16 algorithm=BF
 SUCCESS seed=29 representation=AE16 algorithm=CBF
-Wrote 360 rows (26 failed) to /home/claude/run/repo/results/project_b/clustering_results.csv.
+Wrote 360 rows (26 failed) to results/project_b/clustering_results.csv.

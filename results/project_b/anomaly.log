@@ -539,4 +539,4 @@ SUCCESS withheld=6 seed=28 detector=IF
 SUCCESS withheld=6 seed=29 detector=AE
 SUCCESS withheld=6 seed=29 detector=PCA
 SUCCESS withheld=6 seed=29 detector=IF
-Wrote 540 rows (0 failed) to /home/claude/run/repo/results/project_b/anomaly_results.csv.
+Wrote 540 rows (0 failed) to results/project_b/anomaly_results.csv.

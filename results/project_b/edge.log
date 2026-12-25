@@ -25,4 +25,4 @@ W1209 19:10:17.234000 746 .venv/lib/python3.13/site-packages/torch/onnx/_interna
 [torch.onnx] Optimize the ONNX graph... ✅
 SUCCESS model=AE16_ENCODER
 SUCCESS model=PCA16
-Wrote 2 rows (0 failed) to /home/claude/run/repo/results/project_b/edge_results.csv.
+Wrote 2 rows (0 failed) to results/project_b/edge_results.csv.

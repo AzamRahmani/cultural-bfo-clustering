@@ -16,7 +16,7 @@
     "num_threads": 4
   },
   "command": [
-    "/home/claude/run/repo/.venv/bin/python",
+    ".venv/bin/python",
     "run_project_b_anomaly.py"
   ],
   "completed_at_utc": "2026-12-09T18:09:02+00:00",

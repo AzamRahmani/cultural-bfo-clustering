@@ -838,7 +838,7 @@ SUCCESS wine zscore seed=29 BF
 SUCCESS wine zscore seed=29 GSA
 SUCCESS wine zscore seed=29 BH
 SUCCESS wine zscore seed=29 CBF
-/home/claude/run/repo/.venv/lib/python3.13/site-packages/sklearn/datasets/_openml.py:109: UserWarning: A network error occurred while downloading https://www.openml.org/api/v1/json/data/list/data_name/glass/limit/2/data_version/1. Retrying...
+.venv/lib/python3.13/site-packages/sklearn/datasets/_openml.py:109: UserWarning: A network error occurred while downloading https://www.openml.org/api/v1/json/data/list/data_name/glass/limit/2/data_version/1. Retrying...
   warn(
 Traceback (most recent call last):
   File "/usr/local/lib/python3.13/urllib/request.py", line 1331, in do_open
@@ -874,53 +874,53 @@ OSError: Tunnel connection failed: 403 Forbidden (agent proxy: no rule or networ
 During handling of the above exception, another exception occurred:
 
 Traceback (most recent call last):
-  File "/home/claude/run/repo/run_thesis_faithful.py", line 211, in <module>
+  File "run_thesis_faithful.py", line 211, in <module>
     sys.exit(main())
              ~~~~^^
-  File "/home/claude/run/repo/run_thesis_faithful.py", line 186, in main
+  File "run_thesis_faithful.py", line 186, in main
     rows = run_experiment(
         arguments.datasets, arguments.scalings, arguments.methods, arguments.seeds,
         log=lambda message: print(message, flush=True), checkpoint=checkpoint, loader=loader,
     )
-  File "/home/claude/run/repo/run_thesis_faithful.py", line 101, in run_experiment
+  File "run_thesis_faithful.py", line 101, in run_experiment
     X, y = loader(dataset)
            ~~~~~~^^^^^^^^^
-  File "/home/claude/run/repo/run_thesis_faithful.py", line 56, in load_dataset
+  File "run_thesis_faithful.py", line 56, in load_dataset
     X, y, _, _, _ = load_standardized_dataset(name)
                     ~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^
-  File "/home/claude/run/repo/data_loader.py", line 29, in load_standardized_dataset
+  File "data_loader.py", line 29, in load_standardized_dataset
     dataset = fetch_openml(
         name="glass",
     ...<2 lines>...
         parser="liac-arff",
     )
-  File "/home/claude/run/repo/.venv/lib/python3.13/site-packages/sklearn/utils/_param_validation.py", line 218, in wrapper
+  File ".venv/lib/python3.13/site-packages/sklearn/utils/_param_validation.py", line 218, in wrapper
     return func(*args, **kwargs)
-  File "/home/claude/run/repo/.venv/lib/python3.13/site-packages/sklearn/datasets/_openml.py", line 1016, in fetch_openml
+  File ".venv/lib/python3.13/site-packages/sklearn/datasets/_openml.py", line 1016, in fetch_openml
     data_info = _get_data_info_by_name(
         name, version, data_home, n_retries=n_retries, delay=delay
     )
-  File "/home/claude/run/repo/.venv/lib/python3.13/site-packages/sklearn/datasets/_openml.py", line 334, in _get_data_info_by_name
+  File ".venv/lib/python3.13/site-packages/sklearn/datasets/_openml.py", line 334, in _get_data_info_by_name
     json_data = _get_json_content_from_openml_api(
         url,
     ...<3 lines>...
         delay=delay,
     )
-  File "/home/claude/run/repo/.venv/lib/python3.13/site-packages/sklearn/datasets/_openml.py", line 251, in _get_json_content_from_openml_api
+  File ".venv/lib/python3.13/site-packages/sklearn/datasets/_openml.py", line 251, in _get_json_content_from_openml_api
     return _load_json()
-  File "/home/claude/run/repo/.venv/lib/python3.13/site-packages/sklearn/datasets/_openml.py", line 66, in wrapper
+  File ".venv/lib/python3.13/site-packages/sklearn/datasets/_openml.py", line 66, in wrapper
     return f(*args, **kw)
-  File "/home/claude/run/repo/.venv/lib/python3.13/site-packages/sklearn/datasets/_openml.py", line 246, in _load_json
+  File ".venv/lib/python3.13/site-packages/sklearn/datasets/_openml.py", line 246, in _load_json
     _open_openml_url(url, data_home, n_retries=n_retries, delay=delay)
     ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/claude/run/repo/.venv/lib/python3.13/site-packages/sklearn/datasets/_openml.py", line 178, in _open_openml_url
+  File ".venv/lib/python3.13/site-packages/sklearn/datasets/_openml.py", line 178, in _open_openml_url
     _retry_on_network_error(n_retries, delay, req.full_url)(urlopen)(
     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
         req
         ^^^
     )
     ^
-  File "/home/claude/run/repo/.venv/lib/python3.13/site-packages/sklearn/datasets/_openml.py", line 102, in wrapper
+  File ".venv/lib/python3.13/site-packages/sklearn/datasets/_openml.py", line 102, in wrapper
     return f(*args, **kwargs)
   File "/usr/local/lib/python3.13/urllib/request.py", line 189, in urlopen
     return opener.open(url, data, timeout)
@@ -1781,4 +1781,4 @@ SUCCESS cancer zscore seed=29 BF
 SUCCESS cancer zscore seed=29 GSA
 SUCCESS cancer zscore seed=29 BH
 SUCCESS cancer zscore seed=29 CBF
-Wrote 1680 rows (0 failed) to /home/claude/run/repo/results/thesis_faithful/tf1_results.csv.
+Wrote 1680 rows (0 failed) to results/thesis_faithful/tf1_results.csv.

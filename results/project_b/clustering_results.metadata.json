@@ -13,7 +13,7 @@
     "num_threads": 4
   },
   "command": [
-    "/home/claude/run/repo/.venv/bin/python",
+    ".venv/bin/python",
     "run_project_b_clustering.py"
   ],
   "completed_at_utc": "2026-12-09T16:08:11+00:00",

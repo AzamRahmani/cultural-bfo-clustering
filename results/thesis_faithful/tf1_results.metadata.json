@@ -1,7 +1,7 @@
 {
   "allow_dirty_tree": false,
   "command": [
-    "/home/claude/run/repo/.venv/bin/python",
+    ".venv/bin/python",
     "run_thesis_faithful.py"
   ],
   "completed_at_utc": "2026-12-10T00:25:39+00:00",
