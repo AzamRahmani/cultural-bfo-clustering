@@ -8,6 +8,9 @@ and Evaluation of Results). Section numbers below are the thesis's own.
 It records evidence and decisions to be taken. It changes no algorithm, test,
 or result.
 
+**Note (December 2026):** `original_thesis.pdf` is an English translation that differs from the Persian original in
+Chapters 4 and 5. See `ORIGINAL_THESIS_CHECK.md`.
+
 ## 1. Confirmed by Direct Reading
 
 | Item | Thesis evidence | Section |

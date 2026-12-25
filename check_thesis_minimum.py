@@ -1,4 +1,4 @@
-"""Show that several values of thesis Table 5-3 lie below the lowest intra-cluster distance found for the data.
+"""Show that 11 of the 12 values of the proposed method in thesis Table 5-3 lie below the lowest intra-cluster distance found for the data.
 
 For each dataset, the sum of Euclidean distances is minimized over the centers directly (geometric medians,
 Weiszfeld iterations) from many random starts. No clustering with the same number of clusters should score lower
@@ -12,10 +12,12 @@ import numpy as np
 
 from data_loader import load_standardized_dataset
 
+# Table 5-3 of the Persian original: best, mean and worst of the proposed method (CBF).
 TABLE_5_3 = {
-    "iris": (3, {"K-Means": 97.33, "GA": 96.89, "PSO": 96.65, "BFOA": 96.41, "Proposed": 95.98}),
-    "wine": (3, {"K-Means": 16555.7, "GA": 16401.2, "PSO": 16329.6, "BFOA": 16286.4, "Proposed": 16214.8}),
-    "cancer": (2, {"K-Means": 2964.4, "GA": 2917.6, "PSO": 2891.3, "BFOA": 2864.7, "Proposed": 2836.2}),
+    "iris": (3, {"best": 95.45632, "mean": 96.54812, "worst": 96.34207}),
+    "wine": (3, {"best": 15291.33341, "mean": 15995.33781, "worst": 16101.32785}),
+    "glass": (6, {"best": 198.7692, "mean": 204.56109, "worst": 204.33109}),
+    "cancer": (2, {"best": 2963.55498, "mean": 2963.31206, "worst": 2963.23741}),
 }
 
 
@@ -53,5 +55,5 @@ if __name__ == "__main__":
         values = np.array([local_minimum(X, k, rng) for _ in range(starts)])
         lowest = values.min()
         print(f"{name}: lowest D found {lowest:.4f} ({int((values < lowest + 1e-3).sum())} of {starts} starts)")
-        for method, value in reported.items():
-            print(f"  {method:9s}{value:>10}  {'BELOW the minimum' if value < lowest - 0.05 else 'possible'}")
+        for statistic, value in reported.items():
+            print(f"  {statistic:9s}{value:>10}  {'BELOW the minimum' if value < lowest - 0.005 else 'possible'}")

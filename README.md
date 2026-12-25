@@ -3,14 +3,13 @@
 [![tests](https://github.com/AzamRahmani/cultural-bfo-clustering/actions/workflows/tests.yml/badge.svg)](https://github.com/AzamRahmani/cultural-bfo-clustering/actions/workflows/tests.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 
-This repository is a Python reimplementation and evaluation of my master's thesis (M.Sc. Computer Engineering – Software Engineering, Islamic Azad University, Qazvin Branch, 2016), which combines Bacterial Foraging Optimization with a Cultural Algorithm for data clustering. The original MATLAB code is not available, so the method was rebuilt from its written description and tested under predeclared protocols.
+This repository is a Python reimplementation and evaluation of my master's thesis (M.Sc. Computer Engineering – Software Engineering, Islamic Azad University, Qazvin Branch, 2016), which combines Bacterial Foraging Optimization with a Cultural Algorithm for data clustering. The method was rebuilt from an English translation of the thesis and tested under predeclared protocols. The Persian original and the MATLAB program were found later, in December 2026, and they describe a different variant: see [`ORIGINAL_THESIS_CHECK.md`](ORIGINAL_THESIS_CHECK.md).
 
 ## Key Findings
 
 - **Cultural knowledge helps bacterial foraging.** In a 1,680-run experiment (4 datasets, raw and z-scored features, 7 methods, 30 seeds), the Cultural BF method reached a lower intra-cluster distance than plain BF in every seed on every dataset, at a similar evaluation cost, and was the most stable metaheuristic ([`TF1_RESULTS.md`](TF1_RESULTS.md)). An ablation with 1,200 runs shows that the knowledge itself helps in 6 of 8 cases, while much of the gain comes from the added mutation step ([`TF2_RESULTS.md`](TF2_RESULTS.md)).
 - **It does not beat K-Means.** K-Means was as good or better in all 16 comparisons and significantly better in 7, at a fraction of the computation. The improvements reported in the 2016 thesis were not reproduced.
-- **The 2016 tables used unnormalized data.** The reported K-Means intra-cluster distances match raw features (Wine: 16,555.68 against 16,555.7), although the thesis states that features were normalized ([`check_thesis_scaling.py`](check_thesis_scaling.py), [`THESIS_DIRECT_READING.md`](THESIS_DIRECT_READING.md)).
-- **Eight reported values cannot be reached.** In Table 5-3, all three values of the proposed method, both BFOA values on Iris and Wine, and the GA, PSO and BFOA values on Cancer lie below the lowest intra-cluster distance found for the data ([`check_thesis_minimum.py`](check_thesis_minimum.py)). They come from an English translation of the thesis and still have to be checked against the Persian original.
+- **The reported thesis values cannot be used.** In Table 5-3 of the Persian original, 11 of the 12 values of the proposed method lie below the lowest intra-cluster distance found for the data ([`check_thesis_minimum.py`](check_thesis_minimum.py)). The K-Means, GSA and BH columns are the values published by Hatamlou (2013). Details: [`ORIGINAL_THESIS_CHECK.md`](ORIGINAL_THESIS_CHECK.md).
 - **Extension to sensor data.** On UCI HAR, a 16-dimensional convolutional autoencoder clustered activities better than raw signals, comparably to PCA and worse than handcrafted features; its reconstruction error was the best novelty detector on average but failed on withheld sitting and standing; the encoder has 44,560 parameters and runs in 0.017 ms per window on a server CPU ([`PROJECT_B_RESULTS.md`](PROJECT_B_RESULTS.md)).
 
 Every experiment has a protocol committed before it ran, 30 seeds, paired Wilcoxon tests with Holm correction, and raw results with SHA-256 fingerprints.
@@ -58,6 +57,7 @@ The raw data is not in Git; download it to `data/raw/uci_har_240.zip` as describ
 ## Thesis Verification
 
 - `THESIS_DIRECT_READING.md`: Chapters 4 and 5 read directly; confirmed items, unspecified parameters, new findings, and the decisions they require
+- `ORIGINAL_THESIS_CHECK.md`: comparison with the Persian original and the MATLAB program
 - `check_thesis_scaling.py`: shows that the thesis K-Means intra-cluster distances match unnormalized Iris and Wine
 - `THESIS_FAITHFUL_DECISIONS.md`: decisions and documented assumptions for the thesis-faithful variants
 - `thesis_common.py`, `bf_thesis.py`, `baselines_thesis.py`: thesis-faithful BF, CBF, and GA, PSO, GSA, BH baselines on raw or z-scored data; the Project A prototypes are unchanged
