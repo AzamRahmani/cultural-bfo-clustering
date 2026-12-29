@@ -16,6 +16,8 @@ Every experiment has a protocol committed before it ran, 30 seeds, paired Wilcox
 
 To run all tests or rerun any experiment in Docker, see [`DOCKER.md`](DOCKER.md): `docker compose build`, then `docker compose run --rm tests`.
 
+The results were repeated on Ubuntu 26.04 and Debian 12 from a fresh clone: every repeated run without a neural network is the same, and the autoencoder rows differ between platforms. See [`LINUX_REPRODUCTION.md`](LINUX_REPRODUCTION.md).
+
 ## Experiment V1 (Project A)
 
 The predefined prototype experiment ran once: 4 datasets (Iris, Wine, Glass, Cancer) × 2 algorithms (BF, CBF) × 30 seeds = 240 runs, with 8 Glass failures retained.
